@@ -1,1 +1,1 @@
-PC 1 schreibt ZEILE A
+PC 2 schreibt ZEILE B
